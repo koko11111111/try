@@ -1,0 +1,35 @@
+[
+  {
+    "id": "7d740176-d3db-41bd-a419-e735c66bcdbf",
+    "nameEn": "Premium Wireless Headphones",
+    "nameAr": "سماعات لاسلكية فاخرة",
+    "descEn": "Crystal-clear sound with all-day comfort.",
+    "descAr": "صوت واضح مع راحة طوال اليوم.",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop",
+    "active": true,
+    "createdAt": "2026-07-19T17:57:37.438Z"
+  },
+  {
+    "id": "30bc9452-8f05-4709-802e-a50a9abf094b",
+    "nameEn": "Smart Watch Pro",
+    "nameAr": "ساعة ذكية برو",
+    "descEn": "Track fitness, notifications, and more.",
+    "descAr": "تتبع اللياقة والإشعارات والمزيد.",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=400&fit=crop",
+    "active": true,
+    "createdAt": "2026-07-19T17:57:37.438Z"
+  },
+  {
+    "id": "39fd786d-e271-411b-8437-2feb18a5ec83",
+    "nameEn": "Minimal Backpack",
+    "nameAr": "حقيبة ظهر أنيقة",
+    "descEn": "Sleek design for work and travel.",
+    "descAr": "تصميم أنيق للعمل والسفر.",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=400&fit=crop",
+    "active": true,
+    "createdAt": "2026-07-19T17:57:37.438Z"
+  }
+]

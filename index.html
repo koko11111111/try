@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buy — Shop smart. Order fast.</title>
+    <meta name="description" content="Buy — bilingual product ordering platform. Shop in English or Arabic." />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta property="og:title" content="Buy — Shop smart. Order fast." />
+    <meta property="og:description" content="Browse products, place orders in English or Arabic." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand">
+          <img src="logo.svg" alt="Buy logo" class="brand-logo" />
+          <div>
+            <span class="brand-name" data-i18n="brand">Buy</span>
+            <span class="brand-tagline" data-i18n="tagline">Shop smart. Order fast.</span>
+          </div>
+        </a>
+
+        <nav class="header-nav">
+          <a href="#products" data-i18n="navProducts">Products</a>
+          <a href="admin/login.html" data-i18n="navAdmin">Admin</a>
+        </nav>
+
+        <div class="lang-switch">
+          <button type="button" data-lang-btn="en" class="active">EN</button>
+          <button type="button" data-lang-btn="ar">AR</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <h1 data-i18n="heroTitle">Discover products you'll love</h1>
+          <p data-i18n="heroSubtitle">Browse our catalog, tap Buy, and we'll handle the rest.</p>
+        </div>
+      </section>
+
+      <section id="products" class="products-section">
+        <div class="container">
+          <div id="products-grid" class="products-grid">
+            <p class="empty-state" data-i18n="loading">Loading products…</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p data-i18n="footer">© 2026 Buy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div id="modal-overlay" class="modal-overlay" hidden></div>
+    <div id="buy-modal" class="modal" hidden role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="modal-product-name">Product</h2>
+            <p id="modal-product-price" class="modal-price"></p>
+          </div>
+          <button type="button" id="close-modal" class="icon-btn" aria-label="Close">×</button>
+        </div>
+
+        <form id="buy-form" class="modal-form">
+          <label>
+            <span data-i18n="phone">Phone number</span> *
+            <input type="tel" name="phone1" required placeholder="+966 5XX XXX XXXX" />
+          </label>
+
+          <button type="button" id="toggle-phone2" class="btn-text" data-i18n="addPhone">
+            + Add second phone
+          </button>
+
+          <label id="phone2-group" hidden>
+            <span data-i18n="phone2">Second phone (optional)</span>
+            <input type="tel" id="phone2" name="phone2" placeholder="+966 5XX XXX XXXX" />
+          </label>
+
+          <label>
+            <span data-i18n="location">Delivery location</span> *
+            <input type="text" name="location" required placeholder="City, district, street…" />
+          </label>
+
+          <div class="notes-block">
+            <span class="label" data-i18n="notes">Notes</span>
+            <div id="notes-container"></div>
+            <button type="button" id="add-note-btn" class="btn-text" data-i18n="addNote">
+              + Add another note
+            </button>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" id="close-modal-2" class="btn btn-secondary" onclick="document.getElementById('close-modal').click()" data-i18n="cancel">
+              Cancel
+            </button>
+            <button type="submit" class="btn btn-primary" data-i18n="submitOrder">Submit order</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
